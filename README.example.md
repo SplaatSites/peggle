@@ -75,7 +75,7 @@ Building
   git clone https://github.com/SplaatSites/peggle.git
   ```
 
-- Copy your game's disc image to `orig/58410889`.
+- Copy your game's files to `orig/58410889`.
   - Supported formats: ISO (GCM), RVZ, WIA, WBFS, CISO, NFS, GCZ, TGC
   - After the initial build, the disc image can be deleted to save space.
 
