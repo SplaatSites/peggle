@@ -1,4 +1,4 @@
-Some Game  
+Peggle  
 [![Build Status]][actions] [![Code Progress]][progress] [![Data Progress]][progress] [![Discord Badge]][discord]
 =============
 
@@ -20,13 +20,9 @@ Replace with your Discord server's ID and invite URL.
 [Discord Badge]: https://img.shields.io/discord/727908905392275526?color=%237289DA&logo=discord&logoColor=%23FFFFFF
 [discord]: https://discord.gg/hKx3FJJgrV
 
-A work-in-progress decompilation of Some Game.
+A work-in-progress decompilation of the XBLA Version of Peggle.
 
 This repository does **not** contain any game assets or assembly whatsoever. An existing copy of the game is required.
-
-Supported versions:
-
-- `GAMEID`: Rev 0 (USA)
 
 Dependencies
 ============
@@ -76,10 +72,10 @@ Building
 - Clone the repository:
 
   ```sh
-  git clone https://github.com/my/repo.git
+  git clone https://github.com/SplaatSites/peggle.git
   ```
 
-- Copy your game's disc image to `orig/GAMEID`.
+- Copy your game's disc image to `orig/58410889`.
   - Supported formats: ISO (GCM), RVZ, WIA, WBFS, CISO, NFS, GCZ, TGC
   - After the initial build, the disc image can be deleted to save space.
 
@@ -89,13 +85,6 @@ Building
   python configure.py
   ```
 
-  To use a version other than `GAMEID` (USA), specify it with `--version`.
-
-- Build:
-
-  ```sh
-  ninja
-  ```
 
 Diffing
 =======
